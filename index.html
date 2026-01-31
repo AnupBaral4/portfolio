@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dipesh Baral - Fullstack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">Dipesh<span class="gradient-text">Baral</span></span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="badge fade-in">👋 Welcome to my portfolio</span>
+                    <h1 class="hero-title slide-up">
+                        Hi, I'm <span class="gradient-text">Dipesh Baral</span>
+                        <br>Full Stack Developer
+                    </h1>
+                    <p class="hero-subtitle slide-up-delay">
+                        Crafting premium templates and web applications 
+                        that combine beautiful design with powerful functionality.
+                    </p>
+                    <div class="hero-buttons slide-up-delay-2">
+                        <a href="#products" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                    <div class="hero-stats slide-up-delay-3">
+                        <div class="stat">
+                            <h3 class="stat-number" data-target="5">0</h3>
+                            <p class="stat-label">Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="stat-number" data-target="5">0</h3>
+                            <p class="stat-label">Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="stat-number" data-target="2">0</h3>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container float">
+                        <img src="profile.png" alt="Dipesh Baral" class="profile-image">
+                        <div class="image-decoration">
+                            <div class="decoration-circle"></div>
+                        </div>
+                    </div>
+                    <div class="floating-card card-1">
+                        <div class="card-icon">💻</div>
+                        <div class="card-text">
+                            <div class="card-title">Full Stack</div>
+                            <div class="card-subtitle">Developer</div>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-icon">🎨</div>
+                        <div class="card-text">
+                            <div class="card-title">UI/UX</div>
+                            <div class="card-subtitle">Designer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">About Me</span>
+                <h2 class="section-title">Passionate About Creating <span class="gradient-text">Amazing Experiences</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-grid">
+                    <div class="about-text reveal-left">
+                        <p class="about-description">
+                            Hello! I'm a passionate full-stack developer specializing in creating 
+                            beautiful, functional web applications. With a focus on New 
+                            technology, I build templates and solutions that make a real difference.
+                        </p>
+                        <p class="about-description">
+                            My expertise spans modern web technologies including React, Node.js, 
+                            and advanced UI/UX design. I believe in writing clean, maintainable 
+                            code and creating user experiences that delight.
+                        </p>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-icon">⚛️</div>
+                                <div class="skill-name">React</div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">🎨</div>
+                                <div class="skill-name">Tailwind CSS</div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">📱</div>
+                                <div class="skill-name">Responsive Design</div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">⚡</div>
+                                <div class="skill-name">Performance</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-features reveal-right">
+                        <div class="feature-card">
+                            <div class="feature-icon">🚀</div>
+                            <h3 class="feature-title">Fast & Optimized</h3>
+                            <p class="feature-text">Building lightning-fast applications with best practices</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">💡</div>
+                            <h3 class="feature-title">Creative Solutions</h3>
+                            <p class="feature-text">Innovative approaches to complex problems</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🎯</div>
+                            <h3 class="feature-title">Detail Oriented</h3>
+                            <p class="feature-text">Pixel-perfect designs with attention to detail</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">My Work</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Products</span></h2>
+                <p class="section-subtitle">Premium templates and solutions built with modern technologies</p>
+            </div>
+
+            <div class="product-showcase">
+                <!-- Main Product Card -->
+                <div class="product-card main-product reveal-scale">
+                    <div class="product-badge">
+                        <span class="badge-text">🔥 Latest</span>
+                    </div>
+                    <div class="product-image">
+                        <img src="productimg.png" alt="HealthSync Template">
+                        <div class="product-overlay">
+                            <div class="overlay-content">
+                                <h3>Live Preview</h3>
+                                <p>Click to see the demo</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-header">
+                            <h3 class="product-title">HealthSync - Healthcare Template</h3>
+                            <div class="product-price">
+                                <span class="price-old">$200</span>
+                                <span class="price-current">$60</span>
+                            </div>
+                        </div>
+                        <p class="product-description">
+                            A comprehensive, production-ready healthcare/healthtech website template 
+                            built with React, Tailwind CSS, and Vite. Perfect for hospitals, clinics, 
+                            telemedicine platforms, and healthcare startups.
+                        </p>
+                        
+                        <div class="product-features">
+                            <h4 class="features-title">✨ Key Features:</h4>
+                            <ul class="features-list">
+                                <li>✅ 15 Complete Pages (Home, Services, Doctors, Pricing, Dashboard, etc.)</li>
+                                <li>✅ Hospital Admin Dashboard with Real-time Analytics</li>
+                                <li>✅ 100% Mobile Responsive Design</li>
+                                <li>✅ Working Notifications System</li>
+                                <li>✅ Health Calculators (BMI, Blood Pressure)</li>
+                                <li>✅ Chat Widget & Newsletter Components</li>
+                                <li>✅ Beautiful Scroll Animations</li>
+                                <li>✅ Modern Tech Stack (React 18, Vite, Tailwind CSS)</li>
+                                <li>✅ Comprehensive Documentation</li>
+                                <li>✅ Easy Customization</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-tech">
+                            <h4 class="tech-title">🛠️ Technologies:</h4>
+                            <div class="tech-tags">
+                                <span class="tech-tag">React 18</span>
+                                <span class="tech-tag">Vite</span>
+                                <span class="tech-tag">Tailwind CSS</span>
+                                <span class="tech-tag">Lucide Icons</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+
+                        <div class="product-stats">
+                            <div class="stat-item">
+                                <div class="stat-icon">📄</div>
+                                <div class="stat-info">
+                                    <div class="stat-value">15</div>
+                                    <div class="stat-name">Pages</div>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon">🎨</div>
+                                <div class="stat-info">
+                                    <div class="stat-value">30+</div>
+                                    <div class="stat-name">Components</div>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon">⚡</div>
+                                <div class="stat-info">
+                                    <div class="stat-value">100%</div>
+                                    <div class="stat-name">Responsive</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-actions">
+                            <a href="profile.png" class="btn btn-primary btn-large">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M10 3v14m0 0l-4-4m4 4l4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>Live Demo</span>
+                            </a>
+                            <a href="#contact" class="btn btn-secondary btn-large">
+                                <span>Purchase Now</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coming Soon Cards -->
+                <div class="upcoming-products">
+                    <h3 class="upcoming-title reveal">Coming Soon</h3>
+                    <div class="upcoming-grid">
+                        <div class="upcoming-card reveal-scale">
+                            <div class="upcoming-icon">🏢</div>
+                            <h4>Business Dashboard</h4>
+                            <p>Professional analytics dashboard template</p>
+                            <span class="upcoming-status">In Development</span>
+                        </div>
+                        <div class="upcoming-card reveal-scale">
+                            <div class="upcoming-icon">🛒</div>
+                            <h4>E-Commerce Template</h4>
+                            <p>Full-featured online store solution</p>
+                            <span class="upcoming-status">Planning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">Get In Touch</span>
+                <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+                <p class="section-subtitle">Have a project in mind? Let's create something amazing!</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info reveal-left">
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email Me</h3>
+                        <a href="mailto:anupbaral.new@gmail.com">anupbaral.new@gmail.com</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">💬</div>
+                        <h3>Chat on WhatsApp</h3>
+                        <a href="https://wa.me/9824900315">+977 9824900315</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">🌐</div>
+                        <h3>Follow Me</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">GitHub</a>
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal-right" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Project Inquiry">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required placeholder="Tell me about your project..." rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M18 2L9 11m9-9l-6 16-3-7-7-3 16-6z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">Your<span class="gradient-text">Name</span></span>
+                    <p>Building the future, one line of code at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#products">Products</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Your Name. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">✅</div>
+        <div class="toast-text">Message sent successfully!</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
